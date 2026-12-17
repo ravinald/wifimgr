@@ -24,7 +24,7 @@ GOMOD=$(GOCMD) mod
 GOVULNCHECK_VERSION = v1.3.0
 GOVULNCHECK = $(GOCMD) run golang.org/x/vuln/cmd/govulncheck@$(GOVULNCHECK_VERSION)
 
-GOSEC_VERSION = v2.26.1
+GOSEC_VERSION = v2.30.0
 GOSEC = $(GOCMD) run github.com/securego/gosec/v2/cmd/gosec@$(GOSEC_VERSION)
 
 GOIMPORTS_VERSION = v0.45.0
